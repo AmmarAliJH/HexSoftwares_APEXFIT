@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Fitness Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo-link">
+                <div class="logo">APEX<span>FIT</span></div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#pricing">Membership</a></li>
+                <li><a href="#contact">Join Now</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1>PUSH YOUR LIMITS</h1>
+                <p>Equipped with premium facilities, certified personal trainers, and tailored workout programs.</p>
+                <a href="#pricing" class="btn-primary">View Memberships</a>
+            </div>
+        </section>
+
+        <section id="services" class="section-padding">
+            <div class="container">
+                <h2 class="section-title">Our Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>Cardio & Strength</h3>
+                        <p>Top-tier treadmills, power racks, and free weights to maximize your gains.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Group Classes</h3>
+                        <p>High-energy HIIT, spinning, and yoga sessions led by expert instructors.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Personal Training</h3>
+                        <p>One-on-one professional coaching designed specifically for your fitness goals.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="section-padding alt-bg">
+            <div class="container">
+                <h2 class="section-title">Membership Plans</h2>
+                
+                <div class="toggle-container">
+                    <span>Monthly</span>
+                    <label class="switch">
+                        <input type="checkbox" id="price-toggle">
+                        <span class="slider round"></span>
+                    </label>
+                    <span>Annual (Save 20%)</span>
+                </div>
+
+                <div class="pricing-grid">
+                    <div class="price-card">
+                        <h3>Standard</h3>
+                        <div class="price-box">
+                            $<span class="price-amount" data-monthly="29" data-annual="23">29</span>/mo
+                        </div>
+                        <ul>
+                            <li>Access to Gym Floor</li>
+                            <li>Locker Room Access</li>
+                            <li>1 Free Assessment</li>
+                        </ul>
+                        <a href="#contact" class="btn-secondary">Get Started</a>
+                    </div>
+
+                    <div class="price-card popular">
+                        <div class="badge">Most Popular</div>
+                        <h3>Elite Pro</h3>
+                        <div class="price-box">
+                            $<span class="price-amount" data-monthly="59" data-annual="47">59</span>/mo
+                        </div>
+                        <ul>
+                            <li>24/7 Unlimited Access</li>
+                            <li>All Group Classes Included</li>
+                            <li>2 Personal Training Sessions</li>
+                        </ul>
+                        <a href="#contact" class="btn-primary">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section-padding">
+            <div class="container">
+                <h2 class="section-title">Start Your Journey</h2>
+                <form id="join-form" class="gym-form">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                    <select required>
+                        <option value="" disabled selected>Select a Plan</option>
+                        <option value="standard">Standard Plan</option>
+                        <option value="elite">Elite Pro Plan</option>
+                    </select>
+                    <button type="submit" class="btn-primary">Submit Application</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Apex Fitness Club. Built for structural practice.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
